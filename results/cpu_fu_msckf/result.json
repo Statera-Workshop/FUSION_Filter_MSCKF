@@ -1,0 +1,28 @@
+{
+  "model": "cpu_fu_msckf",
+  "group": "FUSION",
+  "stage": "S-run",
+  "metric": "position_skill",
+  "value": 0.9980834980026941,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 16:46:55",
+  "extra": {
+    "rmse_filter": 1.4231862543263358,
+    "rmse_imu": 783.5486499499096,
+    "updates": 412,
+    "seconds": 60.0,
+    "data": "simulated",
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.002,
+  "end": "2026-12-31 16:47:01"
+}
